@@ -1,0 +1,114 @@
+[
+  {
+    "Id": "631474b1163f5ef5973c94df07f06519",
+    "Name": "Sample Guest 1",
+    "Message": "Congratulations Abdullah and Emaan! May your Nikah be the start of a beautiful life filled with love, patience and endless joy.",
+    "SubmittedAt": "2026-10-02T18:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-02T18:30:00.0000000Z"
+  },
+  {
+    "Id": "5833a198787a5d8486f5462be1f45142",
+    "Name": "Sample Guest 2",
+    "Message": "Wishing you both a lifetime of happiness. Barakallahu lakuma wa baraka alaikuma wa jama'a baynakuma fi khayr.",
+    "SubmittedAt": "2026-10-02T11:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-02T11:30:00.0000000Z"
+  },
+  {
+    "Id": "2df6ef84a61350719ca7b1a611133798",
+    "Name": "Sample Guest 3",
+    "Message": "So excited for the Rasm-e-Hina! May your henna be as deep as your love.",
+    "SubmittedAt": "2026-10-02T04:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-02T04:30:00.0000000Z"
+  },
+  {
+    "Id": "c920df0024f65e79a9cb34f63295d129",
+    "Name": "Sample Guest 4",
+    "Message": "Mubarak ho! May Allah bless this union with peace, understanding and countless blessings.",
+    "SubmittedAt": "2026-10-01T21:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-01T21:30:00.0000000Z"
+  },
+  {
+    "Id": "31ed139b7c2b5cff9b3e034e59871117",
+    "Name": "Sample Guest 5",
+    "Message": "Two wonderful people, one beautiful journey. Can't wait to celebrate with you!",
+    "SubmittedAt": "2026-10-01T14:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-01T14:30:00.0000000Z"
+  },
+  {
+    "Id": "7154fa190e6958e5b506914c9866ef42",
+    "Name": "Sample Guest 6",
+    "Message": "May your home always be filled with laughter, warmth and the sweetness of family. Congratulations!",
+    "SubmittedAt": "2026-10-01T07:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-01T07:30:00.0000000Z"
+  },
+  {
+    "Id": "964fd1c6d3d2521d838709123ceedf78",
+    "Name": "Sample Guest 7",
+    "Message": "Abdullah, take care of our Emaan. Emaan, keep Abdullah on his toes. We love you both and wish you the very best in this new chapter of your lives. May every day together bring you closer, and may your love grow deeper with each passing year. Ameen!",
+    "SubmittedAt": "2026-10-01T00:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-01T00:30:00.0000000Z"
+  },
+  {
+    "Id": "b7ba91eef2515eda8ce508ee21c5439e",
+    "Name": "Sample Guest 8",
+    "Message": "Heartfelt congratulations to you both and to both families. May this be a beautiful beginning.",
+    "SubmittedAt": "2026-09-30T17:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-30T17:30:00.0000000Z"
+  },
+  {
+    "Id": "292960e83cb75691ba5206955592ca07",
+    "Name": "Sample Guest 9",
+    "Message": "Allah aap dono ko hamesha khush rakhe. Bohat bohat mubarak!",
+    "SubmittedAt": "2026-09-30T10:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-30T10:30:00.0000000Z"
+  },
+  {
+    "Id": "4bb61c48ebc0584cab4800c778b431cc",
+    "Name": "Sample Guest 10",
+    "Message": "Here's to love, laughter and happily ever after. See you at the celebration!",
+    "SubmittedAt": "2026-09-30T03:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-30T03:30:00.0000000Z"
+  },
+  {
+    "Id": "5858e09a6bf4560fb895afb768d03cf8",
+    "Name": "Sample Guest 11",
+    "Message": "Sending you all our duas for a blessed Nikah and a lifetime of togetherness.",
+    "SubmittedAt": "2026-09-29T20:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-29T20:30:00.0000000Z"
+  },
+  {
+    "Id": "bb985baaae0e599884a4008c2e6902d7",
+    "Name": "Sample Guest 12",
+    "Message": "What a perfect pair! Wishing you a marriage full of love, trust and good food.",
+    "SubmittedAt": "2026-09-29T13:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-29T13:30:00.0000000Z"
+  },
+  {
+    "Id": "f2cf148759ce5d17bfc6a77bc4ee6f1e",
+    "Name": "Sample Guest 13",
+    "Message": "May Allah put barakah in your marriage and make you each other's comfort and joy.",
+    "SubmittedAt": "2026-09-29T06:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-29T06:30:00.0000000Z"
+  },
+  {
+    "Id": "6161c57c1f76543eb7da7066aa4ecf9d",
+    "Name": "Sample Guest 14",
+    "Message": "Congratulations! Looking forward to the henna night and all the colour and joy it will bring.",
+    "SubmittedAt": "2026-09-28T23:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-28T23:30:00.0000000Z"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "Id": "e24553fb92b955888515c16f49d377d6",
+    "Name": "Sample Guest 1",
+    "Message": "Congratulations on your Shalima! May the Baraat and Walima be filled with joy, music and beautiful memories.",
+    "SubmittedAt": "2026-10-02T18:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-02T18:30:00.0000000Z"
+  },
+  {
+    "Id": "90e069f975aa5c009aeeb261039ba8ec",
+    "Name": "Sample Guest 2",
+    "Message": "Wishing Abdullah and Emaan a lifetime of love, happiness and togetherness. Mubarak!",
+    "SubmittedAt": "2026-10-02T11:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-02T11:30:00.0000000Z"
+  },
+  {
+    "Id": "71558561ae8858d8962f1963f846d9c3",
+    "Name": "Sample Guest 3",
+    "Message": "Can't wait to dance at the Baraat! May this be the happiest day of your lives.",
+    "SubmittedAt": "2026-10-02T04:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-02T04:30:00.0000000Z"
+  },
+  {
+    "Id": "44885f3f58fc5655a4d02092a12a77ca",
+    "Name": "Sample Guest 4",
+    "Message": "May Allah bless your new beginning and fill your home with barakah. Ameen.",
+    "SubmittedAt": "2026-10-01T21:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-01T21:30:00.0000000Z"
+  },
+  {
+    "Id": "7b4e658bed3e543f94f2e6f0bc949cbc",
+    "Name": "Sample Guest 5",
+    "Message": "Emaan, you will make the most beautiful bride. Abdullah, you are one lucky man. Congratulations to you both!",
+    "SubmittedAt": "2026-10-01T14:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-01T14:30:00.0000000Z"
+  },
+  {
+    "Id": "9e0f38697c7e57149ff5ec812d4bdbe8",
+    "Name": "Sample Guest 6",
+    "Message": "Rukhsati wishes: may every step you take together be filled with love and light.",
+    "SubmittedAt": "2026-10-01T07:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-01T07:30:00.0000000Z"
+  },
+  {
+    "Id": "7886010559b35e4aabbea965b3854b85",
+    "Name": "Sample Guest 7",
+    "Message": "Warmest congratulations to Abdullah, Emaan and both families. May your days ahead be full of laughter and your hearts always full of love. We are so happy for you and cannot wait to share this wonderful celebration with you all. Barakallahu lakuma!",
+    "SubmittedAt": "2026-10-01T00:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-10-01T00:30:00.0000000Z"
+  },
+  {
+    "Id": "add8602762b05d88a053948366042d61",
+    "Name": "Sample Guest 8",
+    "Message": "A wedding to remember! Wishing you endless joy and a marriage built on kindness.",
+    "SubmittedAt": "2026-09-30T17:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-30T17:30:00.0000000Z"
+  },
+  {
+    "Id": "2d168dd3d43b55889c1cdb93d6458a91",
+    "Name": "Sample Guest 9",
+    "Message": "Bohat bohat mubarak ho aap dono ko. Allah aap ki jori salamat rakhe.",
+    "SubmittedAt": "2026-09-30T10:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-30T10:30:00.0000000Z"
+  },
+  {
+    "Id": "5562cea3b02a5d9fa4e2b1f44453edd9",
+    "Name": "Sample Guest 10",
+    "Message": "To a beautiful couple: may your love story be the best chapter yet.",
+    "SubmittedAt": "2026-09-30T03:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-30T03:30:00.0000000Z"
+  },
+  {
+    "Id": "f20735e35552578493ff39584787b9d5",
+    "Name": "Sample Guest 11",
+    "Message": "Sending love and duas on your special day. Enjoy every moment!",
+    "SubmittedAt": "2026-09-29T20:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-29T20:30:00.0000000Z"
+  },
+  {
+    "Id": "3052d6bbc69b5d98b7c347819c0e1d9c",
+    "Name": "Sample Guest 12",
+    "Message": "Congratulations! May your Walima be as sweet as the happiness you bring to everyone around you.",
+    "SubmittedAt": "2026-09-29T13:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-29T13:30:00.0000000Z"
+  },
+  {
+    "Id": "95d22a32e8855b91b8f292f2808053e8",
+    "Name": "Sample Guest 13",
+    "Message": "Wishing you a lifetime of adventures together. So happy for you both!",
+    "SubmittedAt": "2026-09-29T06:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-29T06:30:00.0000000Z"
+  },
+  {
+    "Id": "625acc7654c45478b14a98df891c6d01",
+    "Name": "Sample Guest 14",
+    "Message": "Many congratulations on this wonderful occasion. May your bond grow stronger every day.",
+    "SubmittedAt": "2026-09-28T23:00:00.0000000Z",
+    "Approved": true,
+    "ApprovedAt": "2026-09-28T23:30:00.0000000Z"
+  }
+]
